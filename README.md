@@ -20,5 +20,4 @@
 ## Запуск
 
 ```bash
-cd mas_lab3
 python main.py
